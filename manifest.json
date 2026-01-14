@@ -1,0 +1,9 @@
+{
+	"id": "texport",
+	"name": "TeXport",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Export markdown notes to PDF via LaTeX compilation",
+	"author": "TeXport",
+	"isDesktopOnly": true
+}

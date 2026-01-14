@@ -1,0 +1,25 @@
+# Build output
+main.js
+*.js.map
+
+# npm
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian
+data.json
+
+# Test output
+test/*.pdf
+test/*.tex
+test/*.aux
+test/*.log
+test/*.out
+test/_minted/
